@@ -1,4 +1,202 @@
-# bxaic-repro-neurips2026
+<!-- BXAIC-STYLE-V1 -->
+
+<div align="center">
+
+# 🧬 B-XAIC Reproduction
+
+### When Molecular AI Explanations Disagree
+
+**A Reproducibility and Robustness Study of Molecular Graph Neural Networks**
+
+Independent research for the NeurIPS 2026 × ML Intern Reproduction Hackathon.
+
+<br/>
+
+[![NeurIPS](https://img.shields.io/badge/NeurIPS-2026-6245AD?style=for-the-badge)](https://neurips.cc/)
+[![Python](https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.2.2-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![PyG](https://img.shields.io/badge/PyG-2.5.3-3C2179?style=for-the-badge&logo=pyg&logoColor=white)](https://pyg.org/)
+
+[![RDKit](https://img.shields.io/badge/RDKit-Cheminformatics-167E75?style=for-the-badge)](https://www.rdkit.org/)
+[![Captum](https://img.shields.io/badge/Captum-Explainable_AI-EE4C2C?style=for-the-badge)](https://captum.ai/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Research-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.26-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+
+[![Experiments](https://img.shields.io/badge/Experiments-42%2F42-success?style=flat-square)](#-research-at-a-glance)
+[![Evaluations](https://img.shields.io/badge/Evaluations-210%2C000-blue?style=flat-square)](#-research-at-a-glance)
+[![Compute](https://img.shields.io/badge/Compute-CPU_Only-success?style=flat-square)](#reproduce)
+[![License](https://img.shields.io/badge/Code_License-MIT-yellow?style=flat-square)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Preliminary-orange?style=flat-square)](#preliminary-verdict)
+
+<br/>
+
+[![Read Paper](https://img.shields.io/badge/Read_Original_Paper-arXiv-B31B1B?style=for-the-badge&logo=arxiv)](https://arxiv.org/abs/2505.22252v2)
+[![Research Report](https://img.shields.io/badge/Research_Report-View_Results-2563EB?style=for-the-badge)](reports/REPORT.md)
+[![Dataset](https://img.shields.io/badge/Original_Dataset-B--XAIC-FFD21E?style=for-the-badge&logo=huggingface)](https://huggingface.co/datasets/mproszewska/B-XAIC)
+
+</div>
+
+---
+
+## 📑 Table of Contents
+
+- [Research at a Glance](#-research-at-a-glance)
+- [Research Overview](#-research-overview)
+- [Research Architecture](#-research-architecture)
+- [Scientific Figure Gallery](#-scientific-figure-gallery)
+- [Claim Under Test](#claim-under-test)
+- [Preliminary Verdict](#preliminary-verdict)
+- [Experimental Methodology](#what-was-done)
+- [Compatibility Changes](#deviations-from-the-released-code)
+- [Reproduce the Experiments](#reproduce)
+- [Repository Structure](#layout)
+- [Research Roadmap](#-research-roadmap)
+- [Attribution and Licensing](#attribution-license-and-ai-usage)
+- [Author](#-author)
+
+---
+
+## 📊 Research at a Glance
+
+<div align="center">
+
+| Molecular Tasks | Explainers | Graph Evaluations | Scientific Figures |
+| :---: | :---: | :---: | :---: |
+| **7** | **6** | **210,000** | **8** |
+| 5,000 test graphs/task | 42 experiment cells | No retraining | 24 exported files |
+
+| Published PGM NE | Reproduced PGM NE | Checkpoint F1 Agreement |
+| :---: | :---: | :---: |
+| **0.979** | **0.978** | **7 / 7** |
+
+</div>
+
+> **Research status:** The specified falsification criterion was not
+> triggered. The central null-explanation comparison is supported
+> under the tested configuration, while the broader claim is only
+> partially reproduced.
+
+---
+
+## 🔬 Research Overview
+
+This project investigates reproducibility and reliability in molecular
+graph neural network explanations using the B-XAIC benchmark.
+
+It examines two complementary dimensions of explainable AI:
+
+| Evaluation | Description |
+|---|---|
+| **Null Explanation (NE)** | Evaluates attribution uniformity on graphs with constant ground-truth explanations. |
+| **Structural Explanation (SE)** | Evaluates how well atom attribution scores rank the true molecular pattern. |
+
+### Research contributions
+
+- Reproduction of six node-level explainers across seven molecular tasks.
+- Exact weighted F1 agreement across seven released GIN checkpoints.
+- Documented compatibility fixes for the upstream experimental pipeline.
+- Investigation of feature-to-atom attribution aggregation.
+- Analysis of discrepancies between published and reproduced results.
+- Independent robustness investigation, currently in progress.
+- Reproducible scientific figures, execution logs and artifact manifests.
+
+---
+
+## 🏗️ Research Architecture
+
+```mermaid
+flowchart TD
+    A["B-XAIC Molecular Dataset"] --> B["Pinned GIN Checkpoints"]
+    B --> C["Molecular Graph Inference"]
+    C --> D["Gradient Explainers"]
+    C --> E["PGMExplainer"]
+    D --> F["Atom Attribution Masks"]
+    E --> F
+    F --> G["Original NE and SE Evaluation"]
+    G --> H["Published vs Reproduced Results"]
+    F --> I["Attribution Sensitivity Analysis"]
+    F --> J["Phase 4 Robustness Investigation"]
+    H --> K["Scientific Figures and Reports"]
+    I --> K
+    J -. In progress .-> K
+    K --> L["Research Repository"]
+    L -. Planned .-> M["Modal Reproduction"]
+    L -. Planned .-> N["Hugging Face Research App"]
+
+    classDef input fill:#173b50,stroke:#58a6ff,color:#ffffff
+    classDef method fill:#39285c,stroke:#a78bfa,color:#ffffff
+    classDef results fill:#164536,stroke:#3fb950,color:#ffffff
+
+    class A,B input
+    class C,D,E,F,G,I,J method
+    class H,K,L results
+```
+
+---
+
+## 📈 Scientific Figure Gallery
+
+All figures below were generated from experimental results or
+documented published reference values.
+
+<div align="center">
+
+### Null and Structural Explanation Reproduction
+
+<table>
+<tr>
+<td width="50%">
+<img src="figures/fig1_ne_published_vs_reproduced.png" width="100%" alt="Published versus reproduced NE"/>
+<p align="center"><b>Figure 1.</b> Null explanation performance</p>
+</td>
+<td width="50%">
+<img src="figures/fig2_se_published_vs_reproduced.png" width="100%" alt="Published versus reproduced SE"/>
+<p align="center"><b>Figure 2.</b> Structural explanation performance</p>
+</td>
+</tr>
+<tr>
+<td>
+<img src="figures/fig3_ne_heatmap.png" width="100%" alt="NE heatmap"/>
+<p align="center"><b>Figure 3.</b> Seven-task NE heatmap</p>
+</td>
+<td>
+<img src="figures/fig4_se_heatmap.png" width="100%" alt="SE heatmap"/>
+<p align="center"><b>Figure 4.</b> Seven-task SE heatmap</p>
+</td>
+</tr>
+<tr>
+<td>
+<img src="figures/fig5_deviations.png" width="100%" alt="Numerical deviations"/>
+<p align="center"><b>Figure 5.</b> Reproduction discrepancies</p>
+</td>
+<td>
+<img src="figures/fig6_f1_parity.png" width="100%" alt="Checkpoint F1 parity"/>
+<p align="center"><b>Figure 6.</b> Checkpoint F1 agreement</p>
+</td>
+</tr>
+</table>
+
+### Molecular Attribution Visualizations
+
+<img src="figures/fig7_molecular_attributions.png" width="90%" alt="Actual molecular attribution masks"/>
+
+**Figure 7.** Atom-level molecular explanations derived from saved attribution masks.
+
+### Attribution Aggregation Sensitivity
+
+<img src="figures/fig8_aggregation_sensitivity.png" width="90%" alt="Attribution aggregation sensitivity"/>
+
+**Figure 8.** Effect of feature-to-atom attribution reduction on explanation metrics.
+
+</div>
+
+> All eight figures are available in PNG (300 DPI), SVG and PDF
+> formats. See the [figure captions](figures/CAPTIONS.md) and
+> [reproducible plotting code](scripts/generate_figures.py).
+
+---
+
+## 📖 Scientific Reproduction Report
 
 Independent reproduction of the node-explanation results in Table 4 of
 **"B-XAIC Dataset: Benchmarking Explainable AI for Graph Neural Networks Using Chemical Data"**
@@ -122,3 +320,68 @@ Not tracked in git: the dataset (188 MB), the upstream checkout and the per-grap
 - Code in this repository: MIT ([`LICENSE`](LICENSE)).
 - AI tools were used and are documented in [`AI_USAGE.md`](AI_USAGE.md).
 - Citation: [`CITATION.cff`](CITATION.cff). Please cite the original paper.
+
+---
+
+## 🗺️ Research Roadmap
+
+| Milestone | Status |
+|---|---|
+| Paper and repository feasibility investigation | ✅ Completed |
+| CPU smoke test | ✅ Completed |
+| Gradient explainer reproduction | ✅ Completed |
+| PGMExplainer reproduction | ✅ Completed |
+| Attribution sensitivity analysis | ✅ Completed |
+| Scientific figure production | ✅ Completed |
+| Research artifact preservation | ✅ Completed |
+| GitHub repository integration | ✅ Completed |
+| Independent robustness investigation | 🔄 In progress |
+| Independent Modal reproduction | ⏳ Planned |
+| Interactive research application | ⏳ Planned |
+| Final competition submission | ⏳ Planned |
+
+---
+
+## 🔐 Research Integrity
+
+- Original experimental artifacts are preserved.
+- Upstream code and data revisions are pinned.
+- Compatibility changes are documented.
+- Alternative evaluation methods are distinguished from primary results.
+- Scientific limitations and negative findings are reported.
+- AI assistance is transparently disclosed.
+- Final scientific conclusions remain subject to human review.
+
+See [AI Usage](AI_USAGE.md),
+[Third-Party Attribution](THIRD_PARTY.md),
+and [Artifact Manifests](manifests/).
+
+---
+
+## 👨‍🔬 Author
+
+<div align="center">
+
+### Elijah Adetomiwa Adeniji
+
+**Biochemistry · Computational Biology · Artificial Intelligence**
+
+Research interests: Molecular Bioinformatics, Explainable AI,
+Computational Biochemistry and Trustworthy Machine Learning.
+
+[![GitHub](https://img.shields.io/badge/GitHub-DataGuy--Eterniti-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DataGuy-Eterniti)
+
+</div>
+
+---
+
+<div align="center">
+
+**Built at the intersection of chemistry, biology and artificial intelligence.**
+
+NeurIPS 2026 × ML Intern Reproduction Hackathon
+
+Research code: MIT License. Third-party materials retain their
+respective licenses.
+
+</div>
