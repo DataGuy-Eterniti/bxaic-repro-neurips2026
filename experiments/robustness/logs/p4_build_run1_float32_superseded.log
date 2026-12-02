@@ -1,0 +1,45 @@
+B Saliency 2s
+B Deconvolution 3s
+B InputXGradient 4s
+B GuidedBackprop 5s
+B IntegratedGradients 6s
+B PGMExplainer 7s
+P Saliency 8s
+P Deconvolution 9s
+P InputXGradient 10s
+P GuidedBackprop 11s
+P IntegratedGradients 12s
+P PGMExplainer 13s
+X Saliency 14s
+X Deconvolution 15s
+X InputXGradient 16s
+X GuidedBackprop 17s
+X IntegratedGradients 18s
+X PGMExplainer 19s
+indole Saliency 21s
+indole Deconvolution 22s
+indole InputXGradient 23s
+indole GuidedBackprop 24s
+indole IntegratedGradients 25s
+indole PGMExplainer 26s
+PAINS Saliency 28s
+PAINS Deconvolution 29s
+PAINS InputXGradient 30s
+PAINS GuidedBackprop 31s
+PAINS IntegratedGradients 32s
+PAINS PGMExplainer 33s
+rings-count Saliency 35s
+rings-count Deconvolution 36s
+rings-count InputXGradient 37s
+rings-count GuidedBackprop 38s
+rings-count IntegratedGradients 39s
+rings-count PGMExplainer 40s
+rings-max Saliency 42s
+rings-max Deconvolution 43s
+rings-max InputXGradient 44s
+rings-max GuidedBackprop 45s
+rings-max IntegratedGradients 46s
+rings-max PGMExplainer 48s
+done 60s
+
+[timed] exit=0 wall_s=62.2 user_s=61.4 sys_s=1.4 peak_rss_MB=554

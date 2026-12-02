@@ -4,7 +4,7 @@
 
 # 🧬 B-XAIC Reproduction
 
-### When Molecular AI Explanations Disagree
+### Molecular AI Dynamics and Attribution Uniformity Evaluation
 
 **A Reproducibility and Robustness Study of Molecular Graph Neural Networks**
 
@@ -62,8 +62,8 @@ Independent research for the NeurIPS 2026 × ML Intern Reproduction Hackathon.
 
 | Molecular Tasks | Explainers | Graph Evaluations | Scientific Figures |
 | :---: | :---: | :---: | :---: |
-| **7** | **6** | **210,000** | **8** |
-| 5,000 test graphs/task | 42 experiment cells | No retraining | 24 exported files |
+| **7** | **6** | **210,000** | **15** |
+| 5,000 test graphs/task | 42 experiment cells | No retraining | 45 exported files |
 
 | Published PGM NE | Reproduced PGM NE | Checkpoint F1 Agreement |
 | :---: | :---: | :---: |
@@ -97,7 +97,7 @@ It examines two complementary dimensions of explainable AI:
 - Documented compatibility fixes for the upstream experimental pipeline.
 - Investigation of feature-to-atom attribution aggregation.
 - Analysis of discrepancies between published and reproduced results.
-- Independent robustness investigation, currently in progress.
+- Completed independent attribution uniformity and robustness investigation.
 - Reproducible scientific figures, execution logs and artifact manifests.
 
 ---
@@ -193,6 +193,139 @@ documented published reference values.
 > All eight figures are available in PNG (300 DPI), SVG and PDF
 > formats. See the [figure captions](figures/CAPTIONS.md) and
 > [reproducible plotting code](scripts/generate_figures.py).
+
+---
+
+<!-- PHASE4-RESEARCH -->
+
+---
+
+## Independent Research: Attribution Uniformity Evaluation
+
+[![Phase 4](https://img.shields.io/badge/Phase_4-Robustness_Completed-success?style=for-the-badge)](experiments/robustness/FINDINGS.md)
+[![Diagnostics](https://img.shields.io/badge/Diagnostics-210K-blue?style=for-the-badge)](experiments/robustness/results/)
+[![Scientific Figures](https://img.shields.io/badge/Scientific_Figures-15-6245AD?style=for-the-badge)](experiments/robustness/figures/)
+
+Our independent investigation evaluates whether the original B-XAIC
+null-explanation metric can distinguish meaningful explanations
+from uninformative attribution distributions.
+
+### Principal findings
+
+| Attribution method or control | NE score |
+|---|---:|
+| All-zero attribution | 1.000 |
+| Constant attribution | 1.000 |
+| IID uniform noise | 0.982 |
+| PGMExplainer | 0.978 |
+| Deconvolution | 0.766 |
+| IID Gaussian noise | 0.656 |
+| Saliency | 0.591 |
+| GuidedBackprop | 0.546 |
+| InputXGradient | 0.543 |
+| IntegratedGradients | 0.413 |
+| Sparse random attribution | 0.076 |
+| Single-atom attribution | 0.000 |
+
+### Scientific observations
+
+- Uniform random attribution achieves a descriptively higher NE
+  score than PGMExplainer on the evaluated molecules.
+- Within-molecule attribution shuffling changes none of the
+  136,428 evaluated NE outcomes.
+- Shuffling reduces structural explanation performance to chance.
+- Molecular size is associated with NE performance in a
+  method-dependent manner.
+- PGMExplainer approaches chance-level structural performance
+  for larger ground-truth molecular patterns.
+- Entropy-based effective attribution support provides a
+  complementary continuous uniformity diagnostic.
+
+### Independent scientific figures
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+<img src="experiments/robustness/figures/p4_fig1_controls.png" width="100%" alt="Attribution control comparison"/>
+<p><b>Figure 9.</b> Random and constant attribution controls</p>
+</td>
+<td width="50%">
+<img src="experiments/robustness/figures/p4_fig2_ne_vs_size.png" width="100%" alt="NE and molecular size"/>
+<p><b>Figure 10.</b> Molecular size dependence</p>
+</td>
+</tr>
+<tr>
+<td>
+<img src="experiments/robustness/figures/p4_fig3_distribution_diagnostics.png" width="100%" alt="Attribution distributions"/>
+<p><b>Figure 11.</b> Attribution distribution diagnostics</p>
+</td>
+<td>
+<img src="experiments/robustness/figures/p4_fig4_composition.png" width="100%" alt="Molecular composition"/>
+<p><b>Figure 12.</b> Molecular composition associations</p>
+</td>
+</tr>
+<tr>
+<td>
+<img src="experiments/robustness/figures/p4_fig5_joint_ne_se.png" width="100%" alt="Joint NE and SE"/>
+<p><b>Figure 13.</b> Joint NE-SE performance</p>
+</td>
+<td>
+<img src="experiments/robustness/figures/p4_fig6_pgm_structure.png" width="100%" alt="PGMExplainer structural performance"/>
+<p><b>Figure 14.</b> PGMExplainer structural performance</p>
+</td>
+</tr>
+</table>
+
+<img src="experiments/robustness/figures/p4_fig7_ne_vs_uniformity.png" width="85%" alt="NE versus continuous uniformity"/>
+
+**Figure 15.** Original NE versus continuous attribution uniformity.
+
+</div>
+
+### Continuous attribution uniformity diagnostic
+
+The effective fraction of atoms sharing absolute attribution mass
+is evaluated using normalized exponential Shannon entropy.
+
+For attribution probabilities p_i = |a_i| / sum(|a_j|):
+
+$$
+U = \frac{\exp(-\sum_i p_i \ln p_i)}{n}
+$$
+
+This diagnostic measures attribution concentration rather than
+model faithfulness. It is undefined for all-zero attribution masks.
+
+### Scientific interpretation
+
+The specified hackathon falsification criterion was not triggered.
+The original NE comparison remains supported under the tested
+configuration.
+
+However, the high NE scores achieved by random and constant
+controls demonstrate that the metric alone is insufficient
+evidence of model-specific explanation faithfulness.
+
+Similar NE scores do not establish statistical equivalence
+between PGMExplainer and random noise.
+
+The independent analysis is exploratory where indicated, uses
+one split and one checkpoint per task, and does not establish
+causal mechanisms.
+
+### Research artifacts
+
+- [Full independent research report](experiments/robustness/FINDINGS.md)
+- [Phase 4 reproduction instructions](experiments/robustness/README.md)
+- [Machine-readable results](experiments/robustness/results/)
+- [Scientific figure captions](experiments/robustness/figures/CAPTIONS.md)
+- [Analysis scripts](experiments/robustness/scripts/)
+- [Execution logs](experiments/robustness/logs/)
+- [Integrity manifests](experiments/robustness/manifests/)
+
+<!-- PHASE4-RESEARCH-END -->
 
 ---
 
@@ -335,7 +468,7 @@ Not tracked in git: the dataset (188 MB), the upstream checkout and the per-grap
 | Scientific figure production | ✅ Completed |
 | Research artifact preservation | ✅ Completed |
 | GitHub repository integration | ✅ Completed |
-| Independent robustness investigation | 🔄 In progress |
+| Independent robustness investigation | ✅ Completed |
 | Independent Modal reproduction | ⏳ Planned |
 | Interactive research application | ⏳ Planned |
 | Final competition submission | ⏳ Planned |
