@@ -1,0 +1,7 @@
+done X_PGMExplainer [timed] exit=0 wall_s=3116.4 user_s=2898.0 sys_s=8.8 peak_rss_MB=968 [timed] exit=0 wall_s=68.4 user_s=67.2 sys_s=1.1 peak_rss_MB=828 
+done PAINS_PGMExplainer [timed] exit=0 wall_s=3102.5 user_s=2890.5 sys_s=8.9 peak_rss_MB=1008 [timed] exit=0 wall_s=91.0 user_s=89.6 sys_s=1.3 peak_rss_MB=868 
+done indole_PGMExplainer [timed] exit=0 wall_s=3136.8 user_s=2920.4 sys_s=8.8 peak_rss_MB=1015 [timed] exit=0 wall_s=119.2 user_s=117.5 sys_s=1.6 peak_rss_MB=868 
+done rings-count_PGMExplainer [timed] exit=0 wall_s=3274.6 user_s=3060.7 sys_s=9.0 peak_rss_MB=1008 [timed] exit=0 wall_s=169.3 user_s=167.6 sys_s=1.6 peak_rss_MB=868 
+done P_PGMExplainer [timed] exit=0 wall_s=2162.2 user_s=2150.4 sys_s=7.5 peak_rss_MB=970 [timed] exit=0 wall_s=75.9 user_s=74.2 sys_s=1.5 peak_rss_MB=827 
+done rings-max_PGMExplainer [timed] exit=0 wall_s=2371.2 user_s=2359.5 sys_s=7.9 peak_rss_MB=1009 [timed] exit=0 wall_s=45.3 user_s=44.5 sys_s=0.8 peak_rss_MB=869 
+done B_PGMExplainer [timed] exit=0 wall_s=2489.0 user_s=2477.0 sys_s=7.8 peak_rss_MB=971 [timed] exit=0 wall_s=39.0 user_s=38.3 sys_s=0.8 peak_rss_MB=828 

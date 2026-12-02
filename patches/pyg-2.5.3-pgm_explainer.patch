@@ -1,0 +1,9 @@
+# Equivalent source form of scripts/pgm_shim.py (the shim is what was executed; site-packages was not edited).
+# torch_geometric 2.5.3, torch_geometric/contrib/explain/pgm_explainer.py, _explain_graph()
+--- a/torch_geometric/contrib/explain/pgm_explainer.py
++++ b/torch_geometric/contrib/explain/pgm_explainer.py
+@@ -224,2 +224,3 @@
+         candidate_nodes = np.argpartition(
+-            p_values, self.max_subgraph_size)[0:self.max_subgraph_size]
++            p_values, min(self.max_subgraph_size, len(p_values) - 1)
++        )[0:self.max_subgraph_size]

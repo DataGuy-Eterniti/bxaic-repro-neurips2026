@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite it and the original B-XAIC paper (preferred-citation)."
+title: "bxaic-repro-neurips2026: independent reproduction of B-XAIC Table 4 node-explanation results"
+type: software
+version: 0.1.0
+date-released: 2026-12-02
+license: MIT
+# TODO(author): replace the placeholder below with the human author's real name (and ORCID/affiliation) before release.
+authors:
+  - family-names: Adeniji
+    given-names: Elijah Adetomiwa
+keywords: [reproducibility, explainable AI, graph neural networks, cheminformatics, B-XAIC, NeurIPS 2026]
+preferred-citation:
+  type: conference-paper
+  title: "B-XAIC Dataset: Benchmarking Explainable AI for Graph Neural Networks Using Chemical Data"
+  authors:
+    - family-names: Proszewska
+      given-names: Magdalena
+    - family-names: Danel
+      given-names: Tomasz
+    - family-names: Antoszek
+      given-names: Antoni
+    - family-names: Rymarczyk
+      given-names: Dawid
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS), Evaluations & Datasets Track"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2505.22252"

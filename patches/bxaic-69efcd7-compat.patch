@@ -1,0 +1,28 @@
+diff --git a/extract_explanations.py b/extract_explanations.py
+index 1475949..a6f4882 100644
+--- a/extract_explanations.py
++++ b/extract_explanations.py
+@@ -36,8 +36,12 @@ from train_model import get_model, set_seed, test
+ import sys
+ 
+ sys.path.append(f"{os.getcwd()}/libs/ProtGNN")
+-from libs.ProtGNN.Configures import model_args
+-from libs.ProtGNN.models import GnnNets
++try:  # compat: ProtGNN is only needed for ProtGNN checkpoints, not for plain GIN/GCN/GAT
++    from libs.ProtGNN.Configures import model_args
++    from libs.ProtGNN.models import GnnNets
++except ImportError as _e:
++    print(f"ProtGNN unavailable ({_e}); only standard GNN checkpoints can be explained")
++    model_args = GnnNets = None
+ 
+ EXPLAINERS = [
+     "GNNExplainer",
+@@ -127,7 +131,7 @@ def main():
+     loaded_args = loaded["args"]
+ 
+     dataset = XAIMolecularDataset("data", loaded_args["task"], explanations=True)
+-    train_idxs, val_idxs, test_idxs = dataset.get_splits(loaded_args["split"], old=True)
++    train_idxs, val_idxs, test_idxs = dataset.get_splits(loaded_args["split"])
+ 
+     dataset_train, dataset_val, dataset_test = (
+         Subset(dataset, train_idxs),

@@ -1,0 +1,1 @@
+python extract_explanations.py --model_path models_weights/PAINS_0_GIN.pt --save_path out/PAINS_Saliency.pt --explainer_type Saliency --explanation_type phenomenon --node_mask_type attributes --edge_mask_type none

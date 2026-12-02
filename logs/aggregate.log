@@ -1,0 +1,17 @@
+{
+ "PGMExplainer_NE": 0.9782185462776257,
+ "PGM_below_0p8": false,
+ "gaps": {
+  "Saliency": 0.3867223889059118,
+  "IntegratedGradients": 0.5651985797432499,
+  "GuidedBackprop": 0.43188856537178577
+ },
+ "any_gradient_within_0p2_of_PGM": false,
+ "falsification_condition_met": false
+}
+{'explainer': 'Saliency', 'n_tasks': 7, 'NE_mean': 0.5915, 'NE_sd_pop': 0.1234, 'NE_sd_sample': 0.1333, 'SE_mean': 0.8379, 'SE_sd_pop': 0.1453, 'SE_sd_sample': 0.1569, 'avg': 0.7147, 'paper_T4_NE': 0.51, 'paper_T4_NE_sd': 0.12, 'paper_T4_SE': 0.85, 'paper_T4_SE_sd': 0.12, 'paper_T10_NE': 0.513, 'paper_T10_NE_sd': 0.124, 'dev_NE_T10': 0.0785, 'dev_SE_T4': -0.0121}
+{'explainer': 'Deconvolution', 'n_tasks': 7, 'NE_mean': 0.7664, 'NE_sd_pop': 0.1205, 'NE_sd_sample': 0.1302, 'SE_mean': 0.5563, 'SE_sd_pop': 0.2809, 'SE_sd_sample': 0.3034, 'avg': 0.6613, 'paper_T4_NE': 0.79, 'paper_T4_NE_sd': 0.1, 'paper_T4_SE': 0.81, 'paper_T4_SE_sd': 0.09, 'paper_T10_NE': 0.788, 'paper_T10_NE_sd': 0.1, 'dev_NE_T10': -0.0216, 'dev_SE_T4': -0.2537}
+{'explainer': 'InputXGradient', 'n_tasks': 7, 'NE_mean': 0.5425, 'NE_sd_pop': 0.1353, 'NE_sd_sample': 0.1461, 'SE_mean': 0.6734, 'SE_sd_pop': 0.2869, 'SE_sd_sample': 0.3099, 'avg': 0.6079, 'paper_T4_NE': 0.54, 'paper_T4_NE_sd': 0.14, 'paper_T4_SE': 0.83, 'paper_T4_SE_sd': 0.14, 'paper_T10_NE': 0.536, 'paper_T10_NE_sd': 0.137, 'dev_NE_T10': 0.0065, 'dev_SE_T4': -0.1566}
+{'explainer': 'GuidedBackprop', 'n_tasks': 7, 'NE_mean': 0.5463, 'NE_sd_pop': 0.1324, 'NE_sd_sample': 0.143, 'SE_mean': 0.8141, 'SE_sd_pop': 0.1611, 'SE_sd_sample': 0.174, 'avg': 0.6802, 'paper_T4_NE': 0.41, 'paper_T4_NE_sd': 0.12, 'paper_T4_SE': 0.87, 'paper_T4_SE_sd': 0.09, 'paper_T10_NE': 0.408, 'paper_T10_NE_sd': 0.121, 'dev_NE_T10': 0.1383, 'dev_SE_T4': -0.0559}
+{'explainer': 'IntegratedGradients', 'n_tasks': 7, 'NE_mean': 0.413, 'NE_sd_pop': 0.2489, 'NE_sd_sample': 0.2689, 'SE_mean': 0.7535, 'SE_sd_pop': 0.2466, 'SE_sd_sample': 0.2664, 'avg': 0.5833, 'paper_T4_NE': 0.39, 'paper_T4_NE_sd': 0.26, 'paper_T4_SE': 0.85, 'paper_T4_SE_sd': 0.13, 'paper_T10_NE': 0.386, 'paper_T10_NE_sd': 0.26, 'dev_NE_T10': 0.027, 'dev_SE_T4': -0.0965}
+{'explainer': 'PGMExplainer', 'n_tasks': 7, 'NE_mean': 0.9782, 'NE_sd_pop': 0.0153, 'NE_sd_sample': 0.0165, 'SE_mean': 0.7075, 'SE_sd_pop': 0.23, 'SE_sd_sample': 0.2484, 'avg': 0.8428, 'paper_T4_NE': 0.98, 'paper_T4_NE_sd': 0.02, 'paper_T4_SE': 0.76, 'paper_T4_SE_sd': 0.18, 'paper_T10_NE': 0.979, 'paper_T10_NE_sd': 0.02, 'dev_NE_T10': -0.0008, 'dev_SE_T4': -0.0525}

@@ -1,0 +1,12 @@
+[
+ {
+  "test_position": 9,
+  "dataset_index": 155,
+  "smiles": "Oc1[nH]c2ccc(Br)cc2c1N=Nc1ccc(C(F)(F)F)cn1"
+ },
+ {
+  "test_position": 11,
+  "dataset_index": 174,
+  "smiles": "COP(=O)(c1cc(C)cc(Cl)c1)c1c(C(N)=O)[nH]c2ccc(Cl)cc12"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "PGMExplainer_NE": 0.9782185462776257,
+ "PGM_below_0p8": false,
+ "gaps": {
+  "Saliency": 0.3867223889059118,
+  "IntegratedGradients": 0.5651985797432499,
+  "GuidedBackprop": 0.43188856537178577
+ },
+ "any_gradient_within_0p2_of_PGM": false,
+ "falsification_condition_met": false
+}

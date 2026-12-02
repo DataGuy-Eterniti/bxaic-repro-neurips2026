@@ -1,0 +1,38 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Large research artifacts
+data/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.sdf
+*.safetensors
+*.zip
+
+# External artifact storage
+artifacts/*
+!artifacts/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Operating systems
+.DS_Store
+Thumbs.db

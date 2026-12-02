@@ -1,0 +1,50 @@
+B Saliency {'signed_sum': (0.599, 0.997), 'abs_of_sum': (0.599, 0.997), 'sum_of_abs': (0.599, 0.997)}
+P Saliency {'signed_sum': (0.633, 0.996), 'abs_of_sum': (0.633, 0.996), 'sum_of_abs': (0.633, 0.996)}
+X Saliency {'signed_sum': (0.842, 0.872), 'abs_of_sum': (0.842, 0.872), 'sum_of_abs': (0.842, 0.872)}
+indole Saliency {'signed_sum': (0.464, 0.951), 'abs_of_sum': (0.464, 0.951), 'sum_of_abs': (0.464, 0.951)}
+PAINS Saliency {'signed_sum': (0.457, 0.773), 'abs_of_sum': (0.457, 0.773), 'sum_of_abs': (0.457, 0.773)}
+rings-count Saliency {'signed_sum': (0.632, 0.647), 'abs_of_sum': (0.632, 0.647), 'sum_of_abs': (0.632, 0.647)}
+rings-max Saliency {'signed_sum': (0.514, 0.63), 'abs_of_sum': (0.514, 0.63), 'sum_of_abs': (0.514, 0.63)}
+B Deconvolution {'signed_sum': (0.821, 0.741), 'abs_of_sum': (0.821, 0.741), 'sum_of_abs': (0.818, 0.736)}
+P Deconvolution {'signed_sum': (0.839, 0.935), 'abs_of_sum': (0.839, 0.935), 'sum_of_abs': (0.842, 0.932)}
+X Deconvolution {'signed_sum': (0.826, 0.065), 'abs_of_sum': (0.826, 0.065), 'sum_of_abs': (0.829, 0.068)}
+indole Deconvolution {'signed_sum': (0.787, 0.715), 'abs_of_sum': (0.787, 0.715), 'sum_of_abs': (0.788, 0.718)}
+PAINS Deconvolution {'signed_sum': (0.803, 0.336), 'abs_of_sum': (0.803, 0.664), 'sum_of_abs': (0.803, 0.663)}
+rings-count Deconvolution {'signed_sum': (0.474, 0.378), 'abs_of_sum': (0.474, 0.809), 'sum_of_abs': (0.474, 0.809)}
+rings-max Deconvolution {'signed_sum': (0.815, 0.724), 'abs_of_sum': (0.815, 0.724), 'sum_of_abs': (0.817, 0.725)}
+B InputXGradient {'signed_sum': (0.631, 1.0), 'abs_of_sum': (0.545, 1.0), 'sum_of_abs': (0.545, 1.0)}
+P InputXGradient {'signed_sum': (0.465, 1.0), 'abs_of_sum': (0.363, 1.0), 'sum_of_abs': (0.363, 1.0)}
+X InputXGradient {'signed_sum': (0.739, 1.0), 'abs_of_sum': (0.704, 1.0), 'sum_of_abs': (0.704, 1.0)}
+indole InputXGradient {'signed_sum': (0.437, 0.322), 'abs_of_sum': (0.404, 0.779), 'sum_of_abs': (0.404, 0.779)}
+PAINS InputXGradient {'signed_sum': (0.407, 0.492), 'abs_of_sum': (0.322, 0.65), 'sum_of_abs': (0.322, 0.65)}
+rings-count InputXGradient {'signed_sum': (0.711, 0.455), 'abs_of_sum': (0.539, 0.659), 'sum_of_abs': (0.539, 0.659)}
+rings-max InputXGradient {'signed_sum': (0.409, 0.444), 'abs_of_sum': (0.37, 0.588), 'sum_of_abs': (0.37, 0.588)}
+B GuidedBackprop {'signed_sum': (0.647, 0.998), 'abs_of_sum': (0.651, 0.998), 'sum_of_abs': (0.676, 0.997)}
+P GuidedBackprop {'signed_sum': (0.68, 0.995), 'abs_of_sum': (0.693, 0.995), 'sum_of_abs': (0.632, 0.999)}
+X GuidedBackprop {'signed_sum': (0.62, 0.868), 'abs_of_sum': (0.618, 0.868), 'sum_of_abs': (0.595, 0.903)}
+indole GuidedBackprop {'signed_sum': (0.397, 0.931), 'abs_of_sum': (0.318, 0.929), 'sum_of_abs': (0.483, 0.951)}
+PAINS GuidedBackprop {'signed_sum': (0.298, 0.59), 'abs_of_sum': (0.263, 0.77), 'sum_of_abs': (0.441, 0.779)}
+rings-count GuidedBackprop {'signed_sum': (0.618, 0.646), 'abs_of_sum': (0.592, 0.461), 'sum_of_abs': (0.605, 0.478)}
+rings-max GuidedBackprop {'signed_sum': (0.564, 0.672), 'abs_of_sum': (0.467, 0.662), 'sum_of_abs': (0.443, 0.681)}
+B IntegratedGradients {'signed_sum': (0.583, 1.0), 'abs_of_sum': (0.732, 1.0), 'sum_of_abs': (0.732, 1.0)}
+P IntegratedGradients {'signed_sum': (0.625, 1.0), 'abs_of_sum': (0.687, 1.0), 'sum_of_abs': (0.687, 1.0)}
+X IntegratedGradients {'signed_sum': (0.13, 1.0), 'abs_of_sum': (0.284, 1.0), 'sum_of_abs': (0.284, 1.0)}
+indole IntegratedGradients {'signed_sum': (0.264, 0.793), 'abs_of_sum': (0.288, 0.793), 'sum_of_abs': (0.288, 0.793)}
+PAINS IntegratedGradients {'signed_sum': (0.367, 0.471), 'abs_of_sum': (0.634, 0.561), 'sum_of_abs': (0.634, 0.561)}
+rings-count IntegratedGradients {'signed_sum': (0.816, 0.366), 'abs_of_sum': (0.816, 0.837), 'sum_of_abs': (0.816, 0.837)}
+rings-max IntegratedGradients {'signed_sum': (0.107, 0.645), 'abs_of_sum': (0.227, 0.729), 'sum_of_abs': (0.227, 0.729)}
+{'explainer': 'Saliency', 'aggregation': 'signed_sum', 'NE_mean': 0.591, 'NE_sd_pop': 0.123, 'SE_mean': 0.838, 'SE_sd_pop': 0.145, 'paper_NE': 0.513, 'paper_SE': 0.85, 'dev_NE': 0.078, 'dev_SE': -0.012}
+{'explainer': 'Saliency', 'aggregation': 'abs_of_sum', 'NE_mean': 0.591, 'NE_sd_pop': 0.123, 'SE_mean': 0.838, 'SE_sd_pop': 0.145, 'paper_NE': 0.513, 'paper_SE': 0.85, 'dev_NE': 0.078, 'dev_SE': -0.012}
+{'explainer': 'Saliency', 'aggregation': 'sum_of_abs', 'NE_mean': 0.591, 'NE_sd_pop': 0.123, 'SE_mean': 0.838, 'SE_sd_pop': 0.145, 'paper_NE': 0.513, 'paper_SE': 0.85, 'dev_NE': 0.078, 'dev_SE': -0.012}
+{'explainer': 'Deconvolution', 'aggregation': 'signed_sum', 'NE_mean': 0.766, 'NE_sd_pop': 0.12, 'SE_mean': 0.556, 'SE_sd_pop': 0.281, 'paper_NE': 0.788, 'paper_SE': 0.81, 'dev_NE': -0.022, 'dev_SE': -0.254}
+{'explainer': 'Deconvolution', 'aggregation': 'abs_of_sum', 'NE_mean': 0.766, 'NE_sd_pop': 0.12, 'SE_mean': 0.665, 'SE_sd_pop': 0.258, 'paper_NE': 0.788, 'paper_SE': 0.81, 'dev_NE': -0.022, 'dev_SE': -0.145}
+{'explainer': 'Deconvolution', 'aggregation': 'sum_of_abs', 'NE_mean': 0.767, 'NE_sd_pop': 0.121, 'SE_mean': 0.664, 'SE_sd_pop': 0.256, 'paper_NE': 0.788, 'paper_SE': 0.81, 'dev_NE': -0.021, 'dev_SE': -0.146}
+{'explainer': 'InputXGradient', 'aggregation': 'signed_sum', 'NE_mean': 0.543, 'NE_sd_pop': 0.135, 'SE_mean': 0.673, 'SE_sd_pop': 0.287, 'paper_NE': 0.536, 'paper_SE': 0.83, 'dev_NE': 0.007, 'dev_SE': -0.157}
+{'explainer': 'InputXGradient', 'aggregation': 'abs_of_sum', 'NE_mean': 0.464, 'NE_sd_pop': 0.127, 'SE_mean': 0.811, 'SE_sd_pop': 0.172, 'paper_NE': 0.536, 'paper_SE': 0.83, 'dev_NE': -0.072, 'dev_SE': -0.019}
+{'explainer': 'InputXGradient', 'aggregation': 'sum_of_abs', 'NE_mean': 0.464, 'NE_sd_pop': 0.127, 'SE_mean': 0.811, 'SE_sd_pop': 0.172, 'paper_NE': 0.536, 'paper_SE': 0.83, 'dev_NE': -0.072, 'dev_SE': -0.019}
+{'explainer': 'GuidedBackprop', 'aggregation': 'signed_sum', 'NE_mean': 0.546, 'NE_sd_pop': 0.132, 'SE_mean': 0.814, 'SE_sd_pop': 0.161, 'paper_NE': 0.408, 'paper_SE': 0.87, 'dev_NE': 0.138, 'dev_SE': -0.056}
+{'explainer': 'GuidedBackprop', 'aggregation': 'abs_of_sum', 'NE_mean': 0.515, 'NE_sd_pop': 0.156, 'SE_mean': 0.812, 'SE_sd_pop': 0.182, 'paper_NE': 0.408, 'paper_SE': 0.87, 'dev_NE': 0.107, 'dev_SE': -0.058}
+{'explainer': 'GuidedBackprop', 'aggregation': 'sum_of_abs', 'NE_mean': 0.554, 'NE_sd_pop': 0.089, 'SE_mean': 0.827, 'SE_sd_pop': 0.179, 'paper_NE': 0.408, 'paper_SE': 0.87, 'dev_NE': 0.146, 'dev_SE': -0.043}
+{'explainer': 'IntegratedGradients', 'aggregation': 'signed_sum', 'NE_mean': 0.413, 'NE_sd_pop': 0.249, 'SE_mean': 0.754, 'SE_sd_pop': 0.247, 'paper_NE': 0.386, 'paper_SE': 0.85, 'dev_NE': 0.027, 'dev_SE': -0.096}
+{'explainer': 'IntegratedGradients', 'aggregation': 'abs_of_sum', 'NE_mean': 0.524, 'NE_sd_pop': 0.229, 'SE_mean': 0.846, 'SE_sd_pop': 0.155, 'paper_NE': 0.386, 'paper_SE': 0.85, 'dev_NE': 0.138, 'dev_SE': -0.004}
+{'explainer': 'IntegratedGradients', 'aggregation': 'sum_of_abs', 'NE_mean': 0.524, 'NE_sd_pop': 0.229, 'SE_mean': 0.846, 'SE_sd_pop': 0.155, 'paper_NE': 0.386, 'paper_SE': 0.85, 'dev_NE': 0.138, 'dev_SE': -0.004}
