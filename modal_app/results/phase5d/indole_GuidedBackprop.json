@@ -1,0 +1,20 @@
+{
+  "task": "indole",
+  "explainer": "GuidedBackprop",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.3974,
+  "SE": 0.9307,
+  "NE_eligible_fraction": 0.6306,
+  "SE_eligible_fraction": 0.3694,
+  "mask_bytes": 29535950,
+  "score_bytes": 22468,
+  "mask_sha256": "5bb8c51713701b2a7afef131fc9ae6c1e9c19322a317aa5482d21084f0e8824f",
+  "score_sha256": "e1137b27adfc2133827eb6976106227cc4f7772035031d4c0d9ae4ed2e5952b0",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 112.856375742,
+  "reused_completed_run": true
+}

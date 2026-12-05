@@ -1,0 +1,17 @@
+{
+  "phase": "5B",
+  "task": "PAINS",
+  "explainer": "Saliency",
+  "status": "EXECUTION_COMPLETE",
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "gpu_requested": false,
+  "upstream_checksums_verified": true,
+  "mask_bytes": 29224196,
+  "mask_sha256": "b4e66961201f21740535b7a289b87d9f1ab8ae75a101bac77d35bd20daf1fc11",
+  "score_bytes": 22298,
+  "score_sha256": "200f0c05a7195909a694e9f9a7a509bbf582532eb125e3776477715183cdc8f3",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 142.24209126099998
+}

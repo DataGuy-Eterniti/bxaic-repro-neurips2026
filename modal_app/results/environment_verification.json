@@ -1,0 +1,30 @@
+{
+  "phase": "5A",
+  "status": "PASS",
+  "test_type": "synthetic_environment_verification",
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "packages": {
+    "torch": "2.2.2+cpu",
+    "torch-geometric": "2.5.3",
+    "captum": "0.7.0",
+    "rdkit": "2022.9.5",
+    "numpy": "1.26.0",
+    "networkx": "3.1",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "tqdm": "4.70.1"
+  },
+  "cuda_available": false,
+  "rdkit_test_atoms": 6,
+  "gin_output_shape": [
+    6,
+    32
+  ],
+  "gin_output_finite": true,
+  "uniformity_test_expected": 0.5,
+  "uniformity_test_observed": 0.49999999999999994,
+  "runtime_seconds": 0.10796793499999957,
+  "scientific_reproduction_completed": false
+}

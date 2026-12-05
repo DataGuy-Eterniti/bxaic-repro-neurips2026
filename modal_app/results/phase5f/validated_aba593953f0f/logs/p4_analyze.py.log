@@ -1,0 +1,32 @@
+[   10s] diagnostics B
+[   20s] diagnostics P
+[   33s] diagnostics X
+[   46s] diagnostics indole
+[   59s] diagnostics PAINS
+[   74s] diagnostics rings-count
+[   84s] diagnostics rings-max
+{'ne_checked': 136428, 'ne_mismatch': 0, 'se_checked': 73572, 'se_max_abs_diff': 2.979333768582393e-08, 'kind_mismatch': 0}
+[   91s] control zero
+[   94s] control constant
+[  122s] control gaussian
+[  152s] control uniform
+[  179s] control sparse_bernoulli_0.1
+[  209s] control single_atom
+[  229s] shuffle Saliency
+[  247s] shuffle Deconvolution
+[  265s] shuffle InputXGradient
+[  282s] shuffle GuidedBackprop
+[  299s] shuffle IntegratedGradients
+[  316s] shuffle PGMExplainer
+[  316s] wrote controls_by_task.csv (84 rows)
+[  316s] wrote controls_summary.csv (12 rows)
+[  316s] wrote size_bins.csv (280 rows)
+[  316s] wrote size_logit.csv (49 rows)
+[  316s] wrote cell_diagnostics.csv (42 rows)
+[  317s] wrote composition_logit.csv (30 rows)
+[  317s] wrote composition_strata.csv (54 rows)
+[  318s] wrote pgm_structure.csv (42 rows)
+[  318s] wrote pgm_by_pattern_size.csv (108 rows)
+[  318s] wrote uniformity_cells.csv (84 rows)
+[  324s] wrote bootstrap_task_means.csv (6 rows)
+done 324s

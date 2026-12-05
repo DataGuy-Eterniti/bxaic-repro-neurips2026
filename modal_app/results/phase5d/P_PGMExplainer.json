@@ -1,0 +1,19 @@
+{
+  "task": "P",
+  "explainer": "PGMExplainer",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.9844,
+  "SE": 0.9751,
+  "NE_eligible_fraction": 0.8722,
+  "SE_eligible_fraction": 0.1278,
+  "mask_bytes": 22713589,
+  "score_bytes": 22362,
+  "mask_sha256": "616fed176e86790bb435ddce1fc06060d660a05c51dd72d0cf6c5afce424d55d",
+  "score_sha256": "348739bbfa6c840b50040ecf90b738c9730bbd3696c59b38f8a020be06e75b34",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 1809.492920809
+}

@@ -115,7 +115,8 @@ flowchart TD
     F --> G["Original NE and SE Evaluation"]
     G --> H["Published vs Reproduced Results"]
     F --> I["Attribution Sensitivity Analysis"]
-    F --> J["Phase 4 Robustness Investigation"]
+    F --> J["Phase 4 Robustness Inv
+    estigation"]
     H --> K["Scientific Figures and Reports"]
     I --> K
     J -. In progress .-> K
@@ -518,3 +519,37 @@ Research code: MIT License. Third-party materials retain their
 respective licenses.
 
 </div>
+
+
+<!-- PHASE5_RESEARCH_START -->
+
+## Independent cross-environment validation
+
+| Research metric | Result |
+|---|---:|
+| Molecular test positions | 5,000 |
+| Prediction tasks | 7 |
+| Explanation methods | 6 |
+| Principal explanation evaluations | 420,000 |
+| Targeted repeat evaluations | 10,000 |
+| Verified persistent artifacts | 84/84 |
+| Per-molecule reporting agreement | 98.23% |
+| Scientific figures | 35 |
+| Figure exports | 105 |
+
+![Cross-environment agreement](modal_app/results/phase5e/figures/p5_fig16_parity.png)
+
+![Uniformity comparison](modal_app/results/phase5f/comparative_figures/p5_fig31_uniformity_density.png)
+
+![Numerical discrepancy profile](modal_app/results/phase5f/comparative_figures/p5_fig34_graph_discrepancies.png)
+
+- [Complete scientific figure gallery](FIGURE_GALLERY.md)
+- [Cross-environment scientific report](reports/CROSS_ENVIRONMENT_VALIDATION.md)
+- [Aggregate validation results](modal_app/results/phase5e/)
+- [Independent robustness replication](modal_app/results/phase5f/)
+
+Research status: experimental investigation completed;
+manuscript and interactive application development pending.
+Not peer reviewed.
+
+<!-- PHASE5_RESEARCH_END -->

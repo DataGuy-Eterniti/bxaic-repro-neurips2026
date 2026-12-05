@@ -1,0 +1,19 @@
+{
+  "task": "indole",
+  "explainer": "PGMExplainer",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.9705,
+  "SE": 0.5034,
+  "NE_eligible_fraction": 0.6306,
+  "SE_eligible_fraction": 0.3694,
+  "mask_bytes": 24580726,
+  "score_bytes": 22456,
+  "mask_sha256": "55b3d7a924d1659e5746bc1332a5397d3338b8cf035711146cc23039a888702c",
+  "score_sha256": "0e450b59cd2ea0bd61deda9cdf03c0efe60883a495384895ec3314c193ae1ec5",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 1948.1723724400001
+}

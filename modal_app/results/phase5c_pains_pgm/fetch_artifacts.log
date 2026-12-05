@@ -1,0 +1,27 @@
+Cloning into 'external/B-XAIC'...
+Cloning into 'external/B-XAIC/libs/ProtGNN'...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100   283  100   283    0     0   1756      0 --:--:-- --:--:-- --:--:--  1768
+
+100 6391k  100 6391k    0     0  19.1M      0 --:--:-- --:--:-- --:--:-- 19.1M
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100   922  100   922    0     0   6255      0 --:--:-- --:--:-- --:--:--  6272
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 39  172M   39 68.3M    0     0  50.4M      0  0:00:03  0:00:01  0:00:02 68.6M
+100  172M  100  172M    0     0  76.2M      0  0:00:02  0:00:02 --:--:-- 90.6M
+data/data.csv: OK
+data/explanations.sdf: OK
+models_weights/B_0_GIN.pt: OK
+models_weights/PAINS_0_GIN.pt: OK
+models_weights/P_0_GIN.pt: OK
+models_weights/X_0_GIN.pt: OK
+models_weights/indole_0_GIN.pt: OK
+models_weights/rings-count_0_GIN.pt: OK
+models_weights/rings-max_0_GIN.pt: OK

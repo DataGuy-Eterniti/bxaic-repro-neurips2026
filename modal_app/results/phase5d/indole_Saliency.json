@@ -1,0 +1,20 @@
+{
+  "task": "indole",
+  "explainer": "Saliency",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.4637,
+  "SE": 0.9506,
+  "NE_eligible_fraction": 0.6306,
+  "SE_eligible_fraction": 0.3694,
+  "mask_bytes": 29255338,
+  "score_bytes": 22368,
+  "mask_sha256": "3c366238c235bf95a514782bcf3d9511742d69776d835625bd904f487e2a78e6",
+  "score_sha256": "9b9b737b5ebcf71010897198973ba62bb2f1751b42373088b9bec83cb86a1845",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 159.81630869999998,
+  "reused_completed_run": true
+}

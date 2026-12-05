@@ -1,0 +1,20 @@
+{
+  "task": "rings-max",
+  "explainer": "InputXGradient",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.4086,
+  "SE": 0.4443,
+  "NE_eligible_fraction": 0.9446,
+  "SE_eligible_fraction": 0.0554,
+  "mask_bytes": 29663616,
+  "score_bytes": 22486,
+  "mask_sha256": "9640dc68b6c2de858bfd2ef56230907d9078c4007c539e35d85502b3ffec0faf",
+  "score_sha256": "4bb7d5f83ada66ea997fd1ef6be28ff03f04e90d99f37caf3807b306700eee54",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 107.40593137899998,
+  "reused_completed_run": true
+}

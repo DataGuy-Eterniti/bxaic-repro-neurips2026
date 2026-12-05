@@ -1,0 +1,20 @@
+{
+  "task": "X",
+  "explainer": "GuidedBackprop",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.6197,
+  "SE": 0.8677,
+  "NE_eligible_fraction": 0.4354,
+  "SE_eligible_fraction": 0.5646,
+  "mask_bytes": 27636872,
+  "score_bytes": 22374,
+  "mask_sha256": "27801599ee48f53a620df4491f12d0bad12662e281c35ce438c7a52795f2c307",
+  "score_sha256": "a0a0bb791d680fd39a854655e98644b08c21ffc8cd587ffb994a6c8b6873d401",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 94.40677933399999,
+  "reused_completed_run": true
+}

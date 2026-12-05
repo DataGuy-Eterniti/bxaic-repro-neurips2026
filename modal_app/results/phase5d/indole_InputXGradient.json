@@ -1,0 +1,20 @@
+{
+  "task": "indole",
+  "explainer": "InputXGradient",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.437,
+  "SE": 0.3219,
+  "NE_eligible_fraction": 0.6306,
+  "SE_eligible_fraction": 0.3694,
+  "mask_bytes": 29535950,
+  "score_bytes": 22468,
+  "mask_sha256": "45ab7a2115270486114047063e8b6cbf97e1bb20cd4e321d35fd6c02cd64aed2",
+  "score_sha256": "cbcd8fe6c869df8cb5f5d1912deb33541c927eea38615098913fde38dcf72cff",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 123.77080843799996,
+  "reused_completed_run": true
+}

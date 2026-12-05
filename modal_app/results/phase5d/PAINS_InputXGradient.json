@@ -1,0 +1,20 @@
+{
+  "task": "PAINS",
+  "explainer": "InputXGradient",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.4066,
+  "SE": 0.492,
+  "NE_eligible_fraction": 0.6714,
+  "SE_eligible_fraction": 0.3286,
+  "mask_bytes": 29491880,
+  "score_bytes": 22462,
+  "mask_sha256": "6452ccebb9d182cf9c99e18a13fb763d51efcc3712438e965e8db65aec6d94b5",
+  "score_sha256": "1ab1e20d5aa4e809d4d0105c8a42506533f594dcf9197cbc3e2d867309d267cc",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 130.258697954,
+  "reused_completed_run": true
+}

@@ -1,0 +1,19 @@
+{
+  "task": "rings-max",
+  "explainer": "GuidedBackprop",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.5636,
+  "SE": 0.672,
+  "NE_eligible_fraction": 0.9446,
+  "SE_eligible_fraction": 0.0554,
+  "mask_bytes": 29663616,
+  "score_bytes": 22486,
+  "mask_sha256": "df2e416b7de92994eba26e7f2b994b8ec9a4bb0085b3d00f2b7345c6a199d523",
+  "score_sha256": "adcdf71c9a39a7a6bbba521806055c862c38ff672a299fb85d2a5f56a892e407",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 125.933496424
+}

@@ -1,0 +1,20 @@
+{
+  "task": "X",
+  "explainer": "Deconvolution",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.8273,
+  "SE": 0.0678,
+  "NE_eligible_fraction": 0.4354,
+  "SE_eligible_fraction": 0.5646,
+  "mask_bytes": 27590250,
+  "score_bytes": 22368,
+  "mask_sha256": "e56fe4e735cd985d606c4f7bb26313a1fa2bfa4cc22646256adfc81c318d642d",
+  "score_sha256": "e67ad2056cd18d53b457c8ea28f7c3b1723ebe92f5afc458c3a9e6192c390fba",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 104.31061475199999,
+  "reused_completed_run": true
+}

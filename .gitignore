@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.pyc
 .venv/
@@ -36,3 +36,9 @@ temp/
 # Operating systems
 .DS_Store
 Thumbs.db
+
+*.bak
+*.partial
+.modal.toml
+.hf_token
+modal_app/results/**/*.zip

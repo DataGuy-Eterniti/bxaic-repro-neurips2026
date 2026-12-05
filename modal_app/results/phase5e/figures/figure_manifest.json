@@ -1,0 +1,33 @@
+{
+  "phase": "5E-V",
+  "n_figures": 6,
+  "formats": [
+    "png",
+    "svg",
+    "pdf"
+  ],
+  "png_dpi": 300,
+  "source": "Phase 5E aggregate comparison",
+  "full_precision_parity_verified": false,
+  "per_graph_parity_verified": false,
+  "files": [
+    "p5_fig16_parity.pdf",
+    "p5_fig16_parity.png",
+    "p5_fig16_parity.svg",
+    "p5_fig17_residual_heatmaps.pdf",
+    "p5_fig17_residual_heatmaps.png",
+    "p5_fig17_residual_heatmaps.svg",
+    "p5_fig18_agreement_matrix.pdf",
+    "p5_fig18_agreement_matrix.png",
+    "p5_fig18_agreement_matrix.svg",
+    "p5_fig19_error_profile.pdf",
+    "p5_fig19_error_profile.png",
+    "p5_fig19_error_profile.svg",
+    "p5_fig20_bland_altman.pdf",
+    "p5_fig20_bland_altman.png",
+    "p5_fig20_bland_altman.svg",
+    "p5_fig21_pgm_consistency.pdf",
+    "p5_fig21_pgm_consistency.png",
+    "p5_fig21_pgm_consistency.svg"
+  ]
+}

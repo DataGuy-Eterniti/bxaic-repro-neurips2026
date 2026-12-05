@@ -1,0 +1,19 @@
+{
+  "task": "rings-count",
+  "explainer": "PGMExplainer",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.9474,
+  "SE": 0.5025,
+  "NE_eligible_fraction": 0.0152,
+  "SE_eligible_fraction": 0.9848,
+  "mask_bytes": 24842495,
+  "score_bytes": 22550,
+  "mask_sha256": "3dce95954c35b5801b6bf20885d0381deae177064aca043b42725e1db8abcdbe",
+  "score_sha256": "dd64a4867df0f57ee063bb3544008fe8ad2a860d5453d9b2d4c1e08d31c866ca",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 2085.6571520859998
+}

@@ -1,0 +1,19 @@
+{
+  "task": "P",
+  "explainer": "IntegratedGradients",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.6246,
+  "SE": 0.9999,
+  "NE_eligible_fraction": 0.8722,
+  "SE_eligible_fraction": 0.1278,
+  "mask_bytes": 35426334,
+  "score_bytes": 22468,
+  "mask_sha256": "b8a1e0ed28161f038e86d4336a20ca4cd047424c07fab31ba068ac2917d48324",
+  "score_sha256": "ca85185c55a013ef627ddd4419af501311ac5fe929f5200946b0ca84d068ed35",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 155.90129407
+}

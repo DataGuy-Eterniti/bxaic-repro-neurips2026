@@ -1,0 +1,20 @@
+{
+  "task": "X",
+  "explainer": "Saliency",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.842,
+  "SE": 0.872,
+  "NE_eligible_fraction": 0.4354,
+  "SE_eligible_fraction": 0.5646,
+  "mask_bytes": 27443732,
+  "score_bytes": 22274,
+  "mask_sha256": "eb7b5b735d88de78085d2f376f702123562cd304efa988c01fc8e590d223a1ad",
+  "score_sha256": "a5f6f5a8af70192d7e57a05a3fb8cfcc28e58fce2ff19b84674099780cd66202",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 101.456535772,
+  "reused_completed_run": true
+}

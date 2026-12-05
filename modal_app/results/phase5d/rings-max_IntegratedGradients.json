@@ -1,0 +1,19 @@
+{
+  "task": "rings-max",
+  "explainer": "IntegratedGradients",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.1071,
+  "SE": 0.6451,
+  "NE_eligible_fraction": 0.9446,
+  "SE_eligible_fraction": 0.0554,
+  "mask_bytes": 37507902,
+  "score_bytes": 22580,
+  "mask_sha256": "46b793a4f8d507b209fa48a3ed0a6e75397c108f2d98668cb0ccdd1c20720575",
+  "score_sha256": "55ffe94c40f62e0bf0800c664c0372082070a4ea3945d3bb3315c789f5a745e8",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 106.18492549899999
+}

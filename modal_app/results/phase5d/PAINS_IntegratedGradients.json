@@ -1,0 +1,19 @@
+{
+  "task": "PAINS",
+  "explainer": "IntegratedGradients",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.3667,
+  "SE": 0.4711,
+  "NE_eligible_fraction": 0.6714,
+  "SE_eligible_fraction": 0.3286,
+  "mask_bytes": 37314854,
+  "score_bytes": 22556,
+  "mask_sha256": "ddc07b075c6dea5d553ea82a12867089f19e5fc555276c178a6c3cc21ffa4d05",
+  "score_sha256": "5ae0fa500dc2c83c3571d3b5c36c3f17fcfef8a8939b8a129884bae4dc0bc2bb",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 165.82203022
+}

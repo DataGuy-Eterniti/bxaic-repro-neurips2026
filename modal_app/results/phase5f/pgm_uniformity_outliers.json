@@ -1,0 +1,20 @@
+{
+  "paired_records": 35000,
+  "uniformity_differences": 1,
+  "uniformity_reporting_precision": 5,
+  "differences": [
+    {
+      "task": "P",
+      "test_position": 103,
+      "n_atoms": "7",
+      "n_gt_atoms": "1",
+      "kind": "SE",
+      "lor_score": 1.0,
+      "modal_score": 1.0,
+      "lor_U": 0.52365,
+      "modal_U": 0.55171,
+      "absolute_difference": 0.028060000000000085
+    }
+  ],
+  "mechanism_established": false
+}

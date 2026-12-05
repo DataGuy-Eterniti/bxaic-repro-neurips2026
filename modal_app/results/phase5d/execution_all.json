@@ -1,0 +1,9 @@
+{
+  "stage": "all",
+  "scheduled": 40,
+  "completed": 40,
+  "failed": 0,
+  "new_explanation_evaluations": 200000,
+  "persistent_volume": "bxaic-phase5d-artifacts",
+  "scientific_parity_verified": false
+}

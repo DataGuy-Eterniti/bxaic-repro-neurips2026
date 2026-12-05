@@ -1,11 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this reproduction, please cite it and the original B-XAIC paper (preferred-citation)."
-title: "bxaic-repro-neurips2026: independent reproduction of B-XAIC Table 4 node-explanation results"
+title: "Molecular AI Dynamics and Attribution Uniformity Evaluation"
 type: software
-version: 0.1.0
-date-released: 2026-12-02
+version: 0.2.0
 license: MIT
-# TODO(author): replace the placeholder below with the human author's real name (and ORCID/affiliation) before release.
 authors:
   - family-names: Adeniji
     given-names: Elijah Adetomiwa

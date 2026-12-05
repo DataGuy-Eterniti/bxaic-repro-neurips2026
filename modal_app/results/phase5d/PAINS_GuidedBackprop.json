@@ -1,0 +1,19 @@
+{
+  "task": "PAINS",
+  "explainer": "GuidedBackprop",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.2982,
+  "SE": 0.5899,
+  "NE_eligible_fraction": 0.6714,
+  "SE_eligible_fraction": 0.3286,
+  "mask_bytes": 29491880,
+  "score_bytes": 22462,
+  "mask_sha256": "27629d53ba138e11775ed85583b74e4586038dc0822ba17dff0ef551d34b39f4",
+  "score_sha256": "9265cb2db1e842704700003ed472bae22d34c359a8863015eace647c7c7ec780",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 145.81441732800002
+}

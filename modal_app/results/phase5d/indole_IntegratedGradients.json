@@ -1,0 +1,19 @@
+{
+  "task": "indole",
+  "explainer": "IntegratedGradients",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.2642,
+  "SE": 0.7931,
+  "NE_eligible_fraction": 0.6306,
+  "SE_eligible_fraction": 0.3694,
+  "mask_bytes": 37350412,
+  "score_bytes": 22498,
+  "mask_sha256": "6a191eac378924ec8ff06ae4b480c0209eb5c70157f9062853c1f4f9da4ee432",
+  "score_sha256": "3c78f2e69a7ee820130b8daccd2539128cc3e5ff95c94620b2f4020df1dd420b",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 191.89491202
+}

@@ -1,44 +1,99 @@
 # AI usage statement
 
-AI systems were used as research tools in this project. They are not authors or contributors: no AI
-contributor account, co-author trailer or AI-attributed commit exists in this repository. The human author is
-responsible for the content and for checking it.
+AI systems were used as research and software development tools.
+They are not authors. The human author retains responsibility
+for the scientific claims, research decisions, verification,
+repository ownership and eventual publication.
 
-## Lor (Mirendil), an AI research agent
+## Lor (Mirendil)
 
-Lor carried out the hands-on work under the author's phase-by-phase authorization and constraints:
+Lor was used for:
 
-- read the paper (arXiv:2505.22252v2), the upstream repository and the hackathon claim record;
-- built the CPU environment and wrote the compatibility patch, run scripts, aggregation, sensitivity and
-  plotting scripts in this repository;
-- executed every experiment reported here (35 gradient-explainer cells, the PGMExplainer benchmark and full run)
-  on one CPU sandbox, and recorded logs, timings and checksums;
-- drafted the reports, README, figure captions and this statement.
+- Original paper and upstream implementation investigation.
+- Reconstruction of the computational environment.
+- Compatibility patches and experimental scripts.
+- Execution of the original 42-cell reproduction matrix.
+- Independent robustness analysis and statistical diagnostics.
+- Generation of scientific figures and research documentation.
+- Experimental logs, provenance records and checksums.
 
-What Lor did not do: it did not train or fine-tune any model, did not generate, impute or adjust any scientific
-value (every number comes from the authors' checkpoints and evaluation script, or is quoted from the paper), did
-not tune settings to match published scores, and did not publish, push or contact anyone.
+The original Lor matrix comprises 210,000 explanation
+evaluations across six explainers and seven molecular tasks.
 
 ## ChatGPT (OpenAI)
 
-ChatGPT was used for research planning, experimental design,
-phase-by-phase authorization prompts, scientific interpretation,
-methodological critique, resource management, repository integration
-and supporting PowerShell scripts.
+ChatGPT was used for:
+
+- Research planning and experimental design.
+- Scientific interpretation and methodological critique.
+- Python and PowerShell implementation assistance.
+- Modal execution and recovery pipeline development.
+- Cross-environment aggregate and per-molecule validation.
+- Independent robustness replication workflows.
+- Scientific visualization code.
+- Documentation and repository integration.
+- Resource planning and manuscript preparation assistance.
+
+ChatGPT generated supporting code and execution instructions.
+The human operator executed and monitored the local and cloud
+workflows and controlled repository changes.
+
+## Modal computational infrastructure
+
+Modal provided an independent CPU execution environment.
+
+The completed Modal principal matrix contains 210,000
+explanation evaluations, with another 10,000 targeted
+repeat evaluations for artifact recovery.
+
+Modal was also used for independent evaluator verification,
+weighted F1 recomputation, robustness replication and
+artifact integrity validation.
+
+Modal is computational infrastructure, not an author.
 
 ## Hugging Face ML Intern
 
-ML Intern was used for preliminary paper investigation and
-research workflow exploration. No paid experimental jobs were
-launched during that preliminary session.
+ML Intern was used for preliminary paper investigation
+and research workflow exploration.
+
+No paid experimental jobs were launched during that
+preliminary session.
 
 ## Other coding agents
 
 Codex, Cline and Antigravity were not used for this project.
 
-## Verification
+## Human responsibility
 
-Results can be checked without trusting any AI system: `scripts/fetch_artifacts.sh` and `scripts/run_all.sh`
-are intended to regenerate the results from the pinned upstream artifacts, and `manifests/` lists SHA-256 checksums of inputs and
-outputs. Deterministic explainers (the five gradient methods) should reproduce to floating-point precision on
-the same software versions; PGMExplainer is stochastic and reproduces only statistically.
+The human author controls experimental authorization,
+resource expenditure, repository commits, public releases
+and manuscript submission.
+
+AI-generated code, interpretations and documentation require
+human verification. AI assistance does not establish novelty,
+scientific validity or publication eligibility.
+
+## Scientific integrity
+
+Reported numerical results are derived from experimental
+artifacts or explicitly attributed published reference values.
+
+No data fabrication or post-hoc adjustment to force agreement
+with published scores is permitted.
+
+Negative results, numerical discrepancies and methodological
+limitations are retained.
+
+## Reproducibility
+
+The repository includes pinned source revisions, environment
+specifications, experiment scripts, result tables, execution
+logs, scientific figures and checksum manifests.
+
+The two execution environments demonstrate strong aggregate
+and per-molecule agreement, but exact tensor identity is not
+established. Method-specific numerical differences remain,
+particularly for Deconvolution.
+
+This work has not yet been peer reviewed.

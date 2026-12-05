@@ -1,0 +1,16 @@
+{
+    "task":  "PAINS",
+    "explainer":  "Saliency",
+    "molecules":  5000,
+    "lor_NE":  0.457,
+    "modal_NE":  0.457,
+    "lor_SE":  0.7727,
+    "modal_SE":  0.7727,
+    "NE_match":  true,
+    "SE_match":  true,
+    "comparison_precision":  "4 decimal places",
+    "weighted_F1_verified":  false,
+    "runtime_seconds":  142.24209126099998,
+    "upstream_checksums_verified":  true,
+    "modal_run":  "ap-BSeq4pWZRwU8OdBAq23l5w"
+}

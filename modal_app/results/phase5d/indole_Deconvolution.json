@@ -1,0 +1,20 @@
+{
+  "task": "indole",
+  "explainer": "Deconvolution",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.7891,
+  "SE": 0.7139,
+  "NE_eligible_fraction": 0.6306,
+  "SE_eligible_fraction": 0.3694,
+  "mask_bytes": 29491880,
+  "score_bytes": 22462,
+  "mask_sha256": "1d1129aca887da1cedbfc8483906f63214a0401c5e34264f3d0c2db7a7c74551",
+  "score_sha256": "04f7c48a07f9574c40384590c6411c877ca0b223b514710fa49b247d1420a7d2",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 145.83911301499998,
+  "reused_completed_run": true
+}

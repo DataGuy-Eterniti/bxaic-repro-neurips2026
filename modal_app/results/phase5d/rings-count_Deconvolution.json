@@ -1,0 +1,20 @@
+{
+  "task": "rings-count",
+  "explainer": "Deconvolution",
+  "status": "COMPLETE",
+  "gpu_requested": false,
+  "python": "3.10.17 (main, May 21 2025, 23:32:05) [GCC 12.2.0]",
+  "fresh_execution": true,
+  "n_explanations": 5000,
+  "NE": 0.4737,
+  "SE": 0.3779,
+  "NE_eligible_fraction": 0.0152,
+  "SE_eligible_fraction": 0.9848,
+  "mask_bytes": 29709158,
+  "score_bytes": 22556,
+  "mask_sha256": "dcf1c42fdc8ec6d5a175d12ebe4e9d37f54cd998fbf23237563a1cd838148435",
+  "score_sha256": "13139b467971dd88744c44c8504934183fa8f76cf552bbdc103ed8e68d187622",
+  "scientific_parity_verified": false,
+  "runtime_seconds": 167.46831834600002,
+  "reused_completed_run": true
+}

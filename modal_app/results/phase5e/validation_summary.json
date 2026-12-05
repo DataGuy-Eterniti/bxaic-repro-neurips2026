@@ -1,0 +1,260 @@
+{
+  "phase": "5E",
+  "status": "COMPARISON_COMPLETE",
+  "matched_combinations": 42,
+  "lor_explanation_evaluations": 210000,
+  "modal_explanation_evaluations": 210000,
+  "comparison_level": "aggregate_scores",
+  "modal_reporting_precision": "4_decimal_places",
+  "all_metrics_match_at_4dp": false,
+  "full_precision_parity_verified": false,
+  "per_graph_parity_verified": false,
+  "weighted_F1_verified": false,
+  "overall": {
+    "NE": {
+      "n_combinations": 42,
+      "lor_mean": 0.6396623236218445,
+      "modal_mean": 0.6396571428571428,
+      "mean_signed_difference": -5.180764701600454e-06,
+      "MAE": 0.0001756063338589677,
+      "RMSE": 0.00045274886866658907,
+      "max_absolute_difference": 0.0019131937836981416,
+      "matching_at_4dp": 36,
+      "match_fraction": 0.8571428571428571,
+      "largest_discrepancy": {
+        "task": "indole",
+        "explainer": "Deconvolution"
+      }
+    },
+    "SE": {
+      "n_combinations": 42,
+      "lor_mean": 0.7237796858891691,
+      "modal_mean": 0.7239166666666667,
+      "mean_signed_difference": 0.00013698077749753741,
+      "MAE": 0.00021695853785756196,
+      "RMSE": 0.0007229941804220084,
+      "max_absolute_difference": 0.0036905059464480416,
+      "matching_at_4dp": 34,
+      "match_fraction": 0.8095238095238095,
+      "largest_discrepancy": {
+        "task": "B",
+        "explainer": "Deconvolution"
+      }
+    }
+  },
+  "by_explainer": [
+    {
+      "explainer": "Saliency",
+      "metric": "NE",
+      "n_combinations": 7,
+      "lor_mean": 0.5914961573717138,
+      "modal_mean": 0.5915142857142857,
+      "mean_signed_difference": 1.812834257195314e-05,
+      "MAE": 2.9836011193194534e-05,
+      "RMSE": 3.206053394723345e-05,
+      "max_absolute_difference": 4.438486744118286e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "PAINS",
+        "explainer": "Saliency"
+      }
+    },
+    {
+      "explainer": "Saliency",
+      "metric": "SE",
+      "n_combinations": 7,
+      "lor_mean": 0.8379298105090626,
+      "modal_mean": 0.8379571428571428,
+      "mean_signed_difference": 2.7332348080277846e-05,
+      "MAE": 2.7332348080277846e-05,
+      "RMSE": 2.897452355507163e-05,
+      "max_absolute_difference": 3.903549877914969e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "X",
+        "explainer": "Saliency"
+      }
+    },
+    {
+      "explainer": "Deconvolution",
+      "metric": "NE",
+      "n_combinations": 7,
+      "lor_mean": 0.7663780508028047,
+      "modal_mean": 0.7663428571428571,
+      "mean_signed_difference": -3.519365994760136e-05,
+      "MAE": 0.000938104984013025,
+      "RMSE": 0.0011073472600386784,
+      "max_absolute_difference": 0.0019131937836981416,
+      "matching_at_4dp": 1,
+      "match_fraction": 0.14285714285714285,
+      "largest_discrepancy": {
+        "task": "indole",
+        "explainer": "Deconvolution"
+      }
+    },
+    {
+      "explainer": "Deconvolution",
+      "metric": "SE",
+      "n_combinations": 7,
+      "lor_mean": 0.5562845806360294,
+      "modal_mean": 0.5570714285714286,
+      "mean_signed_difference": 0.0007868479353992415,
+      "MAE": 0.001193213754962012,
+      "RMSE": 0.0017700773858883448,
+      "max_absolute_difference": 0.0036905059464480416,
+      "matching_at_4dp": 0,
+      "match_fraction": 0.0,
+      "largest_discrepancy": {
+        "task": "B",
+        "explainer": "Deconvolution"
+      }
+    },
+    {
+      "explainer": "InputXGradient",
+      "metric": "NE",
+      "n_combinations": 7,
+      "lor_mean": 0.5425312398387068,
+      "modal_mean": 0.5425142857142857,
+      "mean_signed_difference": -1.6954124421113865e-05,
+      "MAE": 3.1024721563664504e-05,
+      "RMSE": 3.395559169046503e-05,
+      "max_absolute_difference": 4.590063381726406e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "B",
+        "explainer": "InputXGradient"
+      }
+    },
+    {
+      "explainer": "InputXGradient",
+      "metric": "SE",
+      "n_combinations": 7,
+      "lor_mean": 0.6733612054168915,
+      "modal_mean": 0.6733571428571429,
+      "mean_signed_difference": -4.062559748583906e-06,
+      "MAE": 2.172038465806222e-05,
+      "RMSE": 2.683315421790568e-05,
+      "max_absolute_difference": 5.035217728738273e-05,
+      "matching_at_4dp": 6,
+      "match_fraction": 0.8571428571428571,
+      "largest_discrepancy": {
+        "task": "PAINS",
+        "explainer": "InputXGradient"
+      }
+    },
+    {
+      "explainer": "GuidedBackprop",
+      "metric": "NE",
+      "n_combinations": 7,
+      "lor_mean": 0.54632998090584,
+      "modal_mean": 0.5463285714285714,
+      "mean_signed_difference": -1.409477268470611e-06,
+      "MAE": 1.789909599017988e-05,
+      "RMSE": 2.1782935046671987e-05,
+      "max_absolute_difference": 3.991731740926596e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "X",
+        "explainer": "GuidedBackprop"
+      }
+    },
+    {
+      "explainer": "GuidedBackprop",
+      "metric": "SE",
+      "n_combinations": 7,
+      "lor_mean": 0.8140969267996564,
+      "modal_mean": 0.8141,
+      "mean_signed_difference": 3.0732003436348014e-06,
+      "MAE": 2.843007051959009e-05,
+      "RMSE": 3.009808253425182e-05,
+      "max_absolute_difference": 4.960181309077161e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "indole",
+        "explainer": "GuidedBackprop"
+      }
+    },
+    {
+      "explainer": "IntegratedGradients",
+      "metric": "NE",
+      "n_combinations": 7,
+      "lor_mean": 0.4130199665343758,
+      "modal_mean": 0.4130142857142857,
+      "mean_signed_difference": -5.68082009007915e-06,
+      "MAE": 1.3061506223595507e-05,
+      "RMSE": 1.772717455683624e-05,
+      "max_absolute_difference": 3.529536311666637e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "rings-max",
+        "explainer": "IntegratedGradients"
+      }
+    },
+    {
+      "explainer": "IntegratedGradients",
+      "metric": "SE",
+      "n_combinations": 7,
+      "lor_mean": 0.7535399016260396,
+      "modal_mean": 0.7535428571428572,
+      "mean_signed_difference": 2.9555168175599e-06,
+      "MAE": 1.3378015052879975e-05,
+      "RMSE": 1.7985821685442053e-05,
+      "max_absolute_difference": 3.336193904746043e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "PAINS",
+        "explainer": "IntegratedGradients"
+      }
+    },
+    {
+      "explainer": "PGMExplainer",
+      "metric": "NE",
+      "n_combinations": 7,
+      "lor_mean": 0.9782185462776257,
+      "modal_mean": 0.9782285714285714,
+      "mean_signed_difference": 1.0025150945709121e-05,
+      "MAE": 2.3711684170146796e-05,
+      "RMSE": 2.648896255126846e-05,
+      "max_absolute_difference": 3.637518526367067e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "rings-max",
+        "explainer": "PGMExplainer"
+      }
+    },
+    {
+      "explainer": "PGMExplainer",
+      "metric": "SE",
+      "n_combinations": 7,
+      "lor_mean": 0.7074656903473354,
+      "modal_mean": 0.7074714285714285,
+      "mean_signed_difference": 5.7382240930944505e-06,
+      "MAE": 1.767665387254956e-05,
+      "RMSE": 1.8990312708554383e-05,
+      "max_absolute_difference": 2.5145451443164824e-05,
+      "matching_at_4dp": 7,
+      "match_fraction": 1.0,
+      "largest_discrepancy": {
+        "task": "X",
+        "explainer": "PGMExplainer"
+      }
+    }
+  ],
+  "input_sha256": {
+    "results\\results.csv": "7a58630995fd18a819db41967445220e114f62b022aa6495402e82681afa490f",
+    "modal_app\\results\\phase5d\\summary_all.json": "a91591f1d75327fc08dcf9f6e39af6299c62ee8a6d08d0c159a386fcf71ae9ac",
+    "modal_app\\results\\phase5d\\execution_all.json": "f1c290a1a509cae62111ff76f01bb00932f37fe6083f131019569aea3adc1a77",
+    "modal_app\\results\\phase5b_pains_saliency\\report.json": "202c4e49ade593b5cde3d1b39f73fc2fdc510cff05ffa7a3b6ac279aafece558",
+    "modal_app\\results\\phase5b_pains_saliency\\evaluate_PAINS_Saliency.log": "a649bf75d0856d96899f68db7e17f0c7aaace6c44e254a1d6d57424ec1465e29",
+    "modal_app\\results\\phase5c_pains_pgm\\report.json": "b7c90ef60be8f89f9ef1292080dd13896b387a9ca9c92a26928f4d89bc25652d",
+    "modal_app\\results\\phase5c_pains_pgm\\evaluate_PAINS_PGMExplainer.log": "560b65af4b2e733645db56e5ba0e7c8a805fb6f9b1eedc1cb60e24f45921c833"
+  }
+}

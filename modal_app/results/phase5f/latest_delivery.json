@@ -1,0 +1,99 @@
+{
+  "archive": "phase5f/phase5f_robustness_aba593953f0f.zip",
+  "archive_bytes": 8473074,
+  "archive_sha256": "aba593953f0fd884bcc04a9fa598efa3e560007bf2c878724779d3a710a5663f",
+  "summary": {
+    "phase": "5F-B/C",
+    "status": "ANALYSIS_COMPLETE",
+    "artifact_checksums_verified": 84,
+    "upstream_checksums_verified": true,
+    "persistent_combinations_verified": 42,
+    "unique_test_positions": 5000,
+    "per_graph_records": 210000,
+    "NE_records": 136428,
+    "SE_records": 73572,
+    "cross_environment_metadata_mismatches": 0,
+    "cross_environment_prediction_mismatches": 0,
+    "weighted_F1_cells_checked": 42,
+    "max_internal_f1_difference": 0.0,
+    "max_cross_environment_f1_difference": 0.0,
+    "fresh_checkpoint_inference_performed": false,
+    "lor_per_graph_reporting_precision": 6,
+    "lor_score_rounding_tolerance": 5.00001e-07,
+    "per_graph_records_outside_tolerance": 3718,
+    "modal_evaluator_validation": {
+      "ne_checked": 136428,
+      "ne_mismatch": 0,
+      "se_checked": 73572,
+      "se_max_abs_diff": 2.979333768582393e-08,
+      "kind_mismatch": 0
+    },
+    "modal_evaluator_validation_passed": true,
+    "new_explanation_extractions": 0,
+    "gpu_requested": false,
+    "robustness_summary": {
+      "validation": {
+        "ne_checked": 136428,
+        "ne_mismatch": 0,
+        "se_checked": 73572,
+        "se_max_abs_diff": 2.979333768582393e-08,
+        "kind_mismatch": 0
+      },
+      "shuffle_NE_invariance": {
+        "checked": 136428,
+        "changed": 0
+      },
+      "size_bins": {
+        "edges": [
+          23.0,
+          27.0,
+          32.0,
+          38.0
+        ],
+        "labels": [
+          "7-23",
+          "24-27",
+          "28-32",
+          "33-38",
+          "39-499"
+        ],
+        "n_per_bin": [
+          1121,
+          948,
+          1144,
+          867,
+          920
+        ]
+      },
+      "descriptor_correlations": {
+        "n_atoms~hetero_frac": 0.1245821574848587,
+        "n_atoms~n_rings": 0.6647957744423134,
+        "n_atoms~aromatic_frac": -0.2521009536999039,
+        "n_atoms~n_elements": 0.045439606480500244,
+        "hetero_frac~n_rings": -0.11711171842633362,
+        "hetero_frac~aromatic_frac": -0.425653079965105,
+        "hetero_frac~n_elements": 0.372637129216481,
+        "n_rings~aromatic_frac": 0.13406961496879097,
+        "n_rings~n_elements": 0.006610986866853745,
+        "aromatic_frac~n_elements": -0.062293781170462234
+      },
+      "uniformity_vs_NE_cell_level": {
+        "n_cells": 42,
+        "spearman_rho": 0.007535856089457906,
+        "p": 0.9622225695299278
+      },
+      "uniformity_vs_NE_cell_level_gradient_only": {
+        "n_cells": 35,
+        "spearman_rho": 0.599719887955182,
+        "p": 0.00014036510445885207
+      },
+      "bootstrap": {
+        "resamples": 2000,
+        "unit": "molecule (all tasks and explainers of a molecule resampled together)",
+        "seed": 20261202
+      },
+      "analysis_wall_seconds": 323.6116828918457
+    },
+    "runtime_seconds": 548.9694831850001
+  }
+}
